@@ -1,0 +1,173 @@
+
+/* =========================================
+   CONTENU DES PAGES PROJETS
+========================================= */
+
+.contenu-projet {
+    width: 100%;
+    padding-top: 80px;
+}
+
+/* Sur mobile */
+
+@media screen and (max-width: 700px) {
+    .contenu-projet {
+        padding-top: 55px;
+    }
+}
+
+/* =========================================
+   IMAGES DES PROJETS
+========================================= */
+
+.contenu-projet section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.contenu-projet img,
+.contenu-projet video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   NAVIGATION ENTRE LES PROJETS
+========================================= */
+
+.navigation-projets {
+    width: 100%;
+    max-width: 1920px;
+    min-height: 235px;
+
+    margin: 0 auto;
+    padding: 12px 3% 20px;
+
+    background-color: #f7eeed;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Liens précédent et suivant */
+
+.projet-precedent,
+.projet-suivant {
+    display: flex;
+    flex-direction: column;
+
+    text-decoration: none;
+    color: #000000;
+}
+
+/* Alignement du projet suivant */
+
+.projet-suivant {
+    text-align: right;
+    align-items: flex-end;
+    margin-left: auto;
+}
+
+/* Texte précédent / suivant */
+
+.navigation-label {
+    color: #69b9c4;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+/* Contenu */
+
+.navigation-contenu {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nom du projet */
+
+.navigation-nom {
+    color: #000000;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: -5px;
+}
+
+/* Titre du projet */
+
+.navigation-titre {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* Miniatures */
+
+.navigation-contenu img {
+    display: block;
+
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+}
+
+/* Alignements */
+
+.projet-precedent .navigation-contenu {
+    align-items: flex-start;
+}
+
+.projet-suivant .navigation-contenu {
+    align-items: flex-end;
+}
+
+
+/* =========================================
+   NAVIGATION : MOBILE
+========================================= */
+
+@media screen and (max-width: 700px) {
+
+    .navigation-projets {
+        min-height: 180px;
+        padding: 12px 4% 25px;
+        gap: 15px;
+    }
+
+    .navigation-label {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .navigation-nom {
+        font-size: 13px;
+    }
+
+    .navigation-titre {
+        font-size: 16px;
+    }
+
+    .navigation-contenu img {
+        width: 110px;
+        height: 65px;
+    }
+}
+
+/* Annuler la hauteur imposée par l'accueil */
+
+.contenu-projet #accueil {
+    height: auto;
+    overflow: visible;
+}
+
+.contenu-projet #accueil img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
