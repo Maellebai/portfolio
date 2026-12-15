@@ -1,0 +1,323 @@
+
+/* =========================================
+   CONTENU DES PAGES PROJETS
+========================================= */
+
+.contenu-projet {
+    width: 100%;
+    padding-top: 80px;
+}
+
+/* Sur mobile */
+
+@media screen and (max-width: 700px) {
+    .contenu-projet {
+        padding-top: 55px;
+    }
+}
+
+/* =========================================
+   IMAGES DES PROJETS
+========================================= */
+
+.contenu-projet section {
+    width: 100%;
+    margin: 0 0 50px;
+    padding: 0;
+}
+
+.contenu-projet img,
+.contenu-projet video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   NAVIGATION ENTRE LES PROJETS
+========================================= */
+
+.navigation-projets {
+    width: 100%;
+    max-width: 1920px;
+    min-height: 235px;
+
+    margin: 0 auto;
+    padding: 12px 3% 20px;
+
+    background-color: #f7eeed;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Liens précédent et suivant */
+
+.projet-precedent,
+.projet-suivant {
+    display: flex;
+    flex-direction: column;
+
+    text-decoration: none;
+    color: #000000;
+}
+
+/* Alignement du projet suivant */
+
+.projet-suivant {
+    text-align: right;
+    align-items: flex-end;
+    margin-left: auto;
+}
+
+/* Texte précédent / suivant */
+
+.navigation-label {
+    color: #69b9c4;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+/* Contenu */
+
+.navigation-contenu {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nom du projet */
+
+.navigation-nom {
+    color: #000000;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: -5px;
+}
+
+/* Titre du projet */
+
+.navigation-titre {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* Miniatures */
+
+.navigation-contenu img {
+    display: block;
+
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+}
+
+/* Alignements */
+
+.projet-precedent .navigation-contenu {
+    align-items: flex-start;
+}
+
+.projet-suivant .navigation-contenu {
+    align-items: flex-end;
+}
+
+
+/* =========================================
+   NAVIGATION : MOBILE
+========================================= */
+
+@media screen and (max-width: 700px) {
+
+    .navigation-projets {
+        min-height: 180px;
+        padding: 12px 4% 25px;
+        gap: 15px;
+    }
+
+    .navigation-label {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .navigation-nom {
+        font-size: 13px;
+    }
+
+    .navigation-titre {
+        font-size: 16px;
+    }
+
+    .navigation-contenu img {
+        width: 110px;
+        height: 65px;
+    }
+}
+
+/* Annuler la hauteur imposée par l'accueil */
+
+.contenu-projet #accueil {
+    height: auto;
+    overflow: visible;
+}
+
+.contenu-projet #accueil img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   NAVIGATION ENTRE PROJETS : MOBILE
+========================================= */
+
+@media screen and (max-width: 700px) {
+
+    .navigation-projets {
+        width: 100%;
+        min-height: 0;
+
+        margin: 0 auto;
+        padding: 15px 4% 25px;
+
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .projet-precedent,
+    .projet-suivant {
+        min-width: 0;
+        max-width: 48%;
+    }
+
+    .navigation-label {
+        font-size: 11px;
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+
+    .navigation-nom {
+        font-size: 11px;
+        line-height: 1.3;
+        margin-bottom: 2px;
+    }
+
+    .navigation-titre {
+        font-size: 14px;
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+
+    .navigation-contenu img {
+        width: 100%;
+        max-width: 130px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+}
+
+
+/* =========================================
+   TRÈS PETITS ÉCRANS
+========================================= */
+
+@media screen and (max-width: 380px) {
+
+    .navigation-label {
+        font-size: 10px;
+    }
+
+    .navigation-nom {
+        font-size: 10px;
+    }
+
+    .navigation-titre {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =========================================
+   PAGES PROJETS EN TEXTE HTML
+========================================= */
+.contenu-projet.cas { max-width: 1920px; margin: 0 auto; background: #fff; }
+.contenu-projet .cas-hero { width: 100%; }
+.cas .cas-bloc { padding: 64px 8%; }
+.cas p { line-height: 1.6; font-size: clamp(16px, 1.15vw, 21px); }
+.cas h1 { font-size: clamp(60px, 4.2vw, 76px); line-height: 0.90;letter-spacing: -2px; }
+.contenu-projet.cas .surtitre {
+    color: #c9798f;
+    font-weight: 400;
+    font-size: 24px;
+}
+.cas-titre {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+
+
+.cas .recit { padding-left: 33%; }
+.recit h2 { font-weight: 500; font-size: clamp(24px, 2.2vw, 40px); margin-bottom: 16px; }
+.recit p + p { margin-top: 1em; }
+.vert h2 { color: #418f78; }
+.bleu h2 { color: #69b9c4 }
+.contenu-projet .cas-visuel { width: 90%; margin: 0 auto; padding-bottom: 32px; }
+
+@media (max-width: 900px) {
+    .cas .recit { padding-left: 22px; }
+    .cas .cas-bloc { padding: 36px 22px; }
+    .cas .board { grid-template-columns: 1fr; gap: 24px; padding: 24px 18px 32px; }
+    .board-visuel { order: -1; }
+    .board-affiches { gap: 18px; }
+    .contenu-projet .cas-visuel { width: 100%; padding: 0 10px 20px; }
+}
+
+/* Planches des projets */
+.cas .theme { grid-template-columns: 1fr 1.4fr; gap: 32px 4%; background: var(--fond); color: var(--encre); }
+.theme > h2 { grid-column: 1 / -1; display: block; justify-self: center; text-align: center; background: none; margin: 0; }
+.theme > h2 small { display: block; font-size: max(16px, .45em); font-weight: 500; }
+.theme h3 { font-size: clamp(22px, 1.8vw, 32px); margin: 22px 0 6px; }
+.board-images { display: grid; gap: 20px; }
+@media (max-width: 900px) {
+    .cas .theme { grid-template-columns: 1fr; gap: 24px; }
+    .board-images { order: 0; }
+    .theme .board-textes { order: 1; }
+}
+
+/* Compositions en images individuelles */
+.compo { display: grid; gap: 14px; width: 90%; margin: 0 auto; padding-bottom: 32px; align-items: center; }
+.contenu-projet .compo img { width: 100%; height: auto; min-width: 0; }
+.c-affiches { width: 67%; grid-template-columns: 743fr 517fr; align-items: stretch; }
+.c-affiches img:first-child { grid-row: span 2; }
+.c-site { grid-template-columns: 883fr 1004fr; }
+.c-trois { width: 75%; grid-template-columns: repeat(3, 1fr); }
+.c-nav { grid-template-columns: repeat(2, 800fr);width: 96% }
+.contenu-projet .c-nav img:last-child { grid-column: 1 / -1; width: 75%; justify-self: center; }
+.c-duo { width: 52%; grid-template-columns: 131fr 122fr; }
+.c-skoda { grid-template-columns: 195fr 282fr; grid-auto-flow: dense; align-items: stretch; }
+.c-skoda img:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+.contenu-projet .c-skoda img { height: 100%; object-fit: cover; }
+@media (min-width: 901px) {
+    .contenu-projet.cas img.cas-visuel { width: auto; max-width: 90%; max-height: 85vh; }
+}
+@media (max-width: 900px) {
+    .compo { width: 100%; padding: 0 16px 28px; grid-template-columns: 1fr; gap: 18px; }
+    .c-affiches img:first-child, .c-skoda img:nth-child(2) { grid-row: auto; grid-column: auto; }
+    .contenu-projet .c-nav img:last-child { width: 100%; }
+    .contenu-projet .c-trois img { width: 78%; justify-self: center; }
+}
